@@ -1,0 +1,1 @@
+plantificar deseño y construccion
