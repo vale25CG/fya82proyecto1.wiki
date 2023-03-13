@@ -25,3 +25,5 @@ Antes de Dumont y los hermanos Wright, Gustave Whitehead, otro importante genio 
 En 1911 apareció el primer hidroavión gracias al estadounidense Glen H. Curtiss; en 1913 el primer cuatrimotor, el «Le Grand», diseñado por el ruso Ígor Sikorski y en 1912, Juan Guillermo Villasana creó la hélice Anáhuac, fabricada de madera.
 
 Tras la Primera Guerra Mundial, los ingenieros entendieron, que el rendimiento de la hélice tenía su límite y comenzaron a buscar un nuevo método de propulsión para alcanzar mayores velocidades. En 1930, Frank Whittle patentó sus primeros motores de turbina de compresor centrífugo y Hans von Ohain hizo lo propio en 1935 con sus motores de compresor axial de turbina. En Alemania, el 27 de agosto de 1939 despega el HE-178 de Heinkel que montaba un motor de Ohain, realizando el primer vuelo a reacción pura de la historia.
+
+![avion](https://github.com/vale25CG/fya82proyecto1/blob/main/avion)
