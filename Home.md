@@ -2,11 +2,11 @@
 
 por
 
-**Valentina Isabel Cuadrado Guerra 8-2** (lider)
+**Valentina Isabel Cuadrado Guerra 8-2** (_lider_)
 
-**Lauris Palacio Valdovino** (coordinadora)
+**Lauris Palacio Valdovino** (_coordinadora_)
 
-**Juan Andrés Fonnegra Ramírez** (editor)
+**Juan Andrés Fonnegra Ramírez** (_editor_)
 
 materiales: 
 
