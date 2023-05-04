@@ -2,11 +2,11 @@
 
 por
 
-**valentina isabel cuadrado guerra 8-2**
+**Valentina Isabel Cuadrado Guerra 8-2**
 
-**lauris palacio valdovino** 
+**Lauris Palacio Valdovino** 
 
-**juan andres fonnegra ramirez**
+**Juan Andrés Fonnegra Ramirez**
 
 materiales: 
 
