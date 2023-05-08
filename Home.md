@@ -19,6 +19,8 @@ materiales:
 > tarro 
 
 ect
+
+
  logo del equipo:
 ![logo avion](https://user-images.githubusercontent.com/126509409/236903921-bbadf2f7-990f-4b39-9343-671f4e025f13.png)
 
