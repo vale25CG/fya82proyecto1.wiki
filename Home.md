@@ -17,7 +17,6 @@ materiales:
 > papel 
 
 > tarro 
-
 ect
 
 
