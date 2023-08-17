@@ -1,18 +1,18 @@
 **PLAN LECTOR**
 
-estudiante: valentina isabel cuadrado
+Estudiante: valentina isabel cuadrado
 
-profesor : juan perez perez
+Profesor : juan perez perez
 
-actividad: plan lector 
+Actividad: plan lector 
 
 
-plan lector:
-titulo:** La candida Erendira**
+Plan lector
+**Titulo:** La candida Erendira**
 
-capitulo 1 : un señor nuy viejo con las alas enormes (1968)
+Capitulo 1 : un señor nuy viejo con las alas enormes (1968)
 
-de que trata : Cuenta la historia de cómo un anciano alado cae un día en el patio de Pelayo y Elisenda y causa conmosión y asombro entre los habitantes del pueblo.
+De que trata : Cuenta la historia de cómo un anciano alado cae un día en el patio de Pelayo y Elisenda y causa conmosión y asombro entre los habitantes del pueblo.
 
 
 
