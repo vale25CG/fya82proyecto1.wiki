@@ -8,6 +8,8 @@ por
 
 **Juan Andrés Fonnegra Ramírez** (_editor_)
 
+**Yakelin Sanches Jaramillo**
+
 materiales:
 
 > bateria 
