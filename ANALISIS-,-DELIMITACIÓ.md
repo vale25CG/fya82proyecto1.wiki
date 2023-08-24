@@ -16,4 +16,4 @@ Poco a poco, el ventilador se fue modificando y actualizando de manera que diero
 
 
 
-https://github.com/vale25CG/fya82proyecto1/blob/main/ventilador.jpg
+https://github.com/vale25CG/fya82proyecto1/blob/0c905bc04bfe10a1b86b194dab9e7e81c21f8038/ventilador.jpg
