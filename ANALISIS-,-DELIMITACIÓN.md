@@ -15,4 +15,4 @@ Solo unos años después, Philip Diehl, un ingeniero de origen alemán emigrado 
 
 Poco a poco, el ventilador se fue modificando y actualizando de manera que dieron lugar a diferentes tipos de ventiladores, entre ellos el ventilador de mesa, de techo, de pared y de piso, su aceptación fue tan grande que su uso se extendió por todo el mundo. Podríamos decir que entre los inventos el ventilador ayudó de manera muy positiva a diferentes sectores industriales del S. XIX y que ha contribuido a que la población de todo el mundo pueda combatir el calor de forma eficiente y económica.
 
-
+![VENTILADOR](https://github.com/vale25CG/fya82proyecto1/blob/main/VENTILADOR%20RECICLABLE.jpg)
