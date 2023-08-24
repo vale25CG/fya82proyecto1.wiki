@@ -1,3 +1,7 @@
 posible solución
 
-1
+1CONSEGUIR TODOS LOS MATERIALES SOLICITADOS 
+* cartón
+* silicona
+* motor
+* pintura
