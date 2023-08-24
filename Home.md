@@ -2,13 +2,13 @@
 
 por:
 
-**Valentina Isabel Cuadrado Guerra 8-2** (_lider_)                             
+**Valentina Isabel Cuadrado Guerra 8-2** (_líder_)                             
 
 **Lauris Palacio Valdovino** (_coordinadora_)
 
 **Juan Andrés Fonnegra Ramírez** (_editor_)
 
-**Yakelin Sanches Jaramillo**
+**Yakelin Sánchez Jaramillo** (_Administradora_)
 
 
 
