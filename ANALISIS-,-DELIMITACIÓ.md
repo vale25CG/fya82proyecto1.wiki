@@ -16,4 +16,4 @@ Poco a poco, el ventilador se fue modificando y actualizando de manera que diero
 
 
 
-ventilador.jpg
+Signed-off-by: vale <126509409+vale25CG@users.noreply.github.com>
