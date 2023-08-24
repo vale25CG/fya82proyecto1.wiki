@@ -1,1 +1,0 @@
-recopilacion de informacion 
