@@ -1,4 +1,4 @@
-**_Avion con tetra pack_**
+**_Ventilador con tetra pack_**
 
 por:
 
