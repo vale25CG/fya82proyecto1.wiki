@@ -1,4 +1,4 @@
-![VENTILADOR]( Signed-off-by: vale <126509409+vale25CG@users.noreply.github.com>)
+
 
 Breve historia de los ventiladores
 Podemos creer que [el ventilador es un invento relativamente reciente](https://gigolariccardi.com/es/ventiladores-circuladores/), pero lo cierto es que a lo largo de la historia se han dado diferentes modelos y sistemas de refrigeración que han sido usados con mayor o menor acierto por nuestros antepasados:
