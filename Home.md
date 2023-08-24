@@ -1,6 +1,6 @@
 **_Avion con tetra pack_**
 
-por
+por:
 
 **Valentina Isabel Cuadrado Guerra 8-2** (_lider_)                             
 
@@ -10,16 +10,6 @@ por
 
 **Yakelin Sanches Jaramillo**
 
-materiales:
-
-> bateria 
-
-> motor
-
-> papel 
-
-> tarro 
-ect
 
 
  logo del equipo:
