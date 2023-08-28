@@ -1,4 +1,5 @@
 **_Ventilador con tetra pack_**
+![Ventilador](https://github.com/vale25CG/fya82proyecto1/blob/main/ventilador%208%C2%A82.jpg)
 
 por:
 
