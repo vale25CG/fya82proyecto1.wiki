@@ -6,8 +6,6 @@ por:
 
 **Lauris Palacio Valdovino** (_coordinadora_)
 
-**Juan Andrés Fonnegra Ramírez** (_editor_)
-
 **Yakelin Sánchez Jaramillo** (_Administradora_)
 
 
