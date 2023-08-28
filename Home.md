@@ -13,4 +13,4 @@ por:
 
  logo del equipo:
 
-
+![VENTILADOR](https://github.com/vale25CG/fya82proyecto1/blob/main/logo%20ventilador.jpg)
