@@ -16,6 +16,10 @@ cartón
 silicona 
 pintura
 tapa de botella
+
+
+
+
 ![VENTILADOR](https://github.com/vale25CG/fya82proyecto1/commit/b954a6e4bfaf177e3810d6ad0258df3c5bca9b9f)
 
 
