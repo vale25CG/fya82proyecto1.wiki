@@ -3,12 +3,11 @@
 
 por:
 
-**Valentina Isabel Cuadrado Guerra 8-2** (_líder_)                             
+**Valentina Isabel Cuadrado Guerra 8-2** (_líder_) (_editora_# )                           
 
 **Lauris Palacio Valdovino** (_coordinadora_)
 
 **Yakelin Sánchez Jaramillo** (_Administradora_)
-
 
 
  logo del equipo:
